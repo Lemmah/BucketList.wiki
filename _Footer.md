@@ -1,1 +1,1 @@
-## CopyRight @Lemmah
+## Copyright @Lemmah
